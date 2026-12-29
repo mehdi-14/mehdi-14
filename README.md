@@ -12,34 +12,42 @@
   <a href="https://wa.me/213797413910"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-whatsapp-dark.svg"><img src="assets/btn-whatsapp-light.svg" height="40" alt="WhatsApp"></picture></a>
 </p>
 
-<p align="center">Je construis des outils pour le travail quotidien.<br>Le code de ces projets reste privé.</p>
+<p align="center">I build CRM solutions and tools for everyday work.<br>The source code of these projects is private.</p>
 
-## Projets
+## Projects
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/portal-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/portal-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portal-dark.svg">
+  <img src="assets/portal-light.svg" width="100%" alt="Salesforce API Monitoring Portal built with Apex, LWC and SOQL.">
+</picture>
+<br><br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/wasla-dark.svg">
-  <img src="assets/wasla-light.svg" width="100%" alt="Wasla: tableau de bord avec devis, factures et paiements.">
+  <img src="assets/wasla-light.svg" width="100%" alt="Wasla: dashboard for quotes, invoices and payments.">
 </picture>
 
-Wasla tient les devis, les factures et les paiements, en français, en anglais et en arabe. C'est fait pour les freelances et les agences web en Algérie.
+Wasla handles quotes, invoices and payments in French, English and Arabic, for freelancers and web agencies in Algeria.
 
 <table>
   <tr>
     <td width="50%">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="assets/darfolio-dark.svg">
-        <img src="assets/darfolio-light.svg" width="100%" alt="Darfolio: tableau de bord pour une agence immobilière.">
+        <img src="assets/darfolio-light.svg" width="100%" alt="Darfolio: real estate agency dashboard.">
       </picture>
       <br>
-      Darfolio sert aux agences immobilières: biens, clients, matching, agenda et équipe.
+      Darfolio is a SaaS platform for real estate agencies: listings, clients, matching, calendar and team.
     </td>
     <td width="50%">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="assets/resto-dark.svg">
-        <img src="assets/resto-light.svg" width="100%" alt="Système de restauration: table, commande, caisse, ticket.">
+        <img src="assets/resto-light.svg" width="100%" alt="Restaurant POS: table, order, checkout, receipt.">
       </picture>
       <br>
-      Système de restauration: caisse et gestion pour un restaurant, sur Windows, hors ligne.
+      Restaurant POS: offline point of sale and management for Windows.
     </td>
   </tr>
 </table>
@@ -50,5 +58,5 @@ Wasla tient les devis, les factures et les paiements, en français, en anglais e
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/stack-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="Salesforce, Next.js, Express, Prisma, Electron">
+  <img src="assets/stack-light.svg" width="100%" alt="Apex, LWC, SOQL, OmniStudio, React, Next.js, Node.js, Express, PostgreSQL, Prisma, Docker, Electron">
 </picture>
